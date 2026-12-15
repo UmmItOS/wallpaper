@@ -1,6 +1,9 @@
 # Wallpaper
 
-This is a repository that stores my wallpapers. All the images are sourced from the internet and are used for my dotfiles wallpaper.
+This is a repository that stores my wallpapers. All the images are sourced from the internet.
+
+> [!NOTE]
+> UmmItOS now ships with the latest UmmItOS default wallpaper, so this repository is kept only as an archive or for other uses. You are still welcome to use it, but it probably won't be updated much.
 
 ## LICENSE
 
